@@ -1,0 +1,93 @@
+  <!-- ====================================================================
+       ADMIN MODAL: PAYMENT RECEIVED (PROMPTS FOR PICKUP NAME, ADDRESS, PHONE)
+       ==================================================================== -->
+  <div id="adminPickupModal" class="modal-backdrop hidden">
+    <form class="modal-box" id="adminPickupForm" role="dialog" aria-modal="true" aria-labelledby="pickupModalTitle">
+      <div class="modal-head">
+        <div>
+          <h3 id="pickupModalTitle" style="font-size: 1.4rem;">Confirm Payment &amp; Set Pickup Details</h3>
+          <span class="field-hint" id="pickupModalOrderRef">Order #</span>
+        </div>
+        <button type="button" class="close-x-btn" data-close-modal="adminPickupModal" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px;"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="field-hint" style="margin: 0 0 16px;">
+        The Name, Address, and Phone Number you enter below will immediately appear to the adopter when they track their order number.
+      </p>
+      <div class="form-grid">
+        <div class="field full">
+          <label for="pickupNameInput">Pickup Contact Full Name *</label>
+          <input type="text" id="pickupNameInput" required placeholder="e.g. Lanny Lerner" />
+        </div>
+        <div class="field full">
+          <label for="pickupAddressInput">Pickup Location Full Address *</label>
+          <input type="text" id="pickupAddressInput" required placeholder="Street address, City, State, ZIP" />
+        </div>
+        <div class="field full">
+          <label for="pickupPhoneInput">Pickup Contact Phone Number *</label>
+          <input type="tel" id="pickupPhoneInput" required placeholder="(337) 555-0148" />
+        </div>
+        <div class="field full">
+          <label for="pickupNotesInput">Pickup Schedule / Instructions (Optional)</label>
+          <textarea id="pickupNotesInput" rows="2" placeholder="e.g. Call 20 minutes before arrival; bring a soft carrier."></textarea>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px;">
+        <button type="button" class="btn btn-secondary" data-close-modal="adminPickupModal">Cancel</button>
+        <button type="submit" class="btn btn-emerald">Confirm Payment Received</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ====================================================================
+       ADMIN MODAL: DECLINE PAYMENT / DECLINE APPLICATION (REASON CONTEXT)
+       ==================================================================== -->
+  <div id="adminDeclineModal" class="modal-backdrop hidden">
+    <form class="modal-box" id="adminDeclineForm" role="dialog" aria-modal="true" aria-labelledby="declineModalTitle">
+      <div class="modal-head">
+        <div>
+          <h3 id="declineModalTitle" style="font-size: 1.4rem;">Decline Payment — Provide Reason</h3>
+          <span class="field-hint" id="declineModalOrderRef">Order #</span>
+        </div>
+        <button type="button" class="close-x-btn" data-close-modal="adminDeclineModal" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px;"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="field-hint" style="margin: 0 0 10px;">
+        This message will be shown directly to the applicant when they track their order number.
+      </p>
+      <div class="quick-chips" id="declineQuickChips"></div>
+      <div class="field">
+        <label for="declineReasonInput">Reason Message *</label>
+        <textarea id="declineReasonInput" rows="3" required placeholder="Explain clearly why this payment or application was declined..."></textarea>
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px;">
+        <button type="button" class="btn btn-secondary" data-close-modal="adminDeclineModal">Cancel</button>
+        <button type="submit" class="btn btn-danger" id="declineSubmitBtn">Submit Decline</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ====================================================================
+       ADMIN MODAL: FULL RECEIPT VIEWER
+       ==================================================================== -->
+  <div id="receiptViewerModal" class="modal-backdrop hidden">
+    <div class="modal-box wide" role="dialog" aria-modal="true" aria-labelledby="receiptViewerTitle">
+      <div class="modal-head">
+        <div>
+          <h3 id="receiptViewerTitle" style="font-size: 1.35rem;">Payment Receipt Inspection</h3>
+          <span class="field-hint" id="receiptViewerMeta"></span>
+        </div>
+        <button type="button" class="close-x-btn" data-close-modal="receiptViewerModal" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px;"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="receiptViewerBody" style="text-align: center;"></div>
+      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px;">
+        <a id="receiptDownloadLink" href="#" download="payment-receipt" class="btn btn-secondary btn-sm">Download Receipt File</a>
+        <button type="button" class="btn btn-primary btn-sm" data-close-modal="receiptViewerModal">Done</button>
+      </div>
+    </div>
+  </div>
+

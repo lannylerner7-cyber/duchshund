@@ -1,0 +1,43 @@
+    <!-- ====================================================================
+         VIEW 3: FULL ADMIN PANEL
+         ==================================================================== -->
+    <section id="viewAdmin" class="container hidden">
+      <div class="admin-shell">
+        <div class="admin-header-bar">
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <img src="assets/favicon.png" alt="Personal Paws Rehoming dachshund and home mark" style="width: 46px; height: 46px; object-fit:contain;" />
+            <div>
+              <h2>Personal Paws Rehoming Staff Panel</h2>
+              <p>Review applicant answers, inspect payment receipts, approve/decline applications, and release pickup location details.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+            <span class="status-badge" id="storageModeBadge" style="background: rgba(255,255,255,0.14); color: #FFFFFF; border-color: rgba(255,255,255,0.3);">Storage Sync</span>
+            <button type="button" class="btn btn-white btn-sm" id="btnEnableAdminAlerts">Enable Browser Alerts</button><button type="button" class="btn btn-white btn-sm" id="btnAdminRefresh">Refresh Orders</button><button type="button" class="btn btn-white btn-sm" id="btnAdminLogout">Sign out</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="adminKpiGrid"></div>
+        <section class="info-panel"><h3>Staff app &amp; notifications</h3><p>Install this dashboard on your phone. Browser push requires HTTPS and push-service keys on the server.</p><button type="button" class="btn btn-primary btn-sm" id="btnInstallAdminPwa">Install Staff App</button><span id="pwaInstallHint" class="field-hint"></span></section>
+
+        <section class="info-panel" aria-labelledby="catalogAdminTitle">
+          <div class="catalog-admin-heading"><div><span class="eyebrow">CONTENT MANAGEMENT</span><h3 id="catalogAdminTitle">Dog listings &amp; media library</h3><p>Publish, edit, price, pause, or remove listings. Upload photos and short videos for each dog.</p></div><button type="button" class="btn btn-primary btn-sm" id="btnAddDog">Add a dog</button></div>
+          <div id="dogEditorList" class="dog-editor-list"></div>
+          <p class="catalog-media-note">Accepted media: JPG, PNG, WebP, MP4 and WebM. Keep uploads rights-cleared and only publish accurate health and availability details.</p>
+        </section>
+
+        <section class="info-panel"><h3>Payment methods</h3><p>Enter your receiving details and tick each method you accept. Unticked methods show as unavailable.</p><form id="paymentAdminForm"></form></section>
+
+        <div class="admin-toolbar">
+          <input type="search" id="adminSearchInput" class="admin-search" placeholder="Search by Tracking #, Applicant Name, Phone, City, or Puppy..." />
+          <div class="filter-pills" id="adminFilterPills">
+            <button type="button" class="filter-pill active" data-filter="all">All Orders</button>
+            <button type="button" class="filter-pill" data-filter="pending_payment">Payment Pending</button>
+            <button type="button" class="filter-pill" data-filter="payment_received">Payment Received</button>
+            <button type="button" class="filter-pill" data-filter="declined">Declined</button>
+          </div>
+        </div>
+
+        <div class="admin-order-list" id="adminOrderList"></div>
+      </div>
+    </section>
