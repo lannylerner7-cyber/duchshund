@@ -1,0 +1,85 @@
+[
+  {
+    "id": "willow",
+    "name": "Willow",
+    "breed": "Silver & Tan Long-Haired Dapple",
+    "age": "9 Weeks Old",
+    "sex": "Female",
+    "description": "Sweet silver-and-tan dapple girl with soft feathered ears and expressive blue-flecked eyes. Loves curling up right beside you after playtime.",
+    "price": 150,
+    "status": "published",
+    "photos": [
+      "assets/images/puppy-02.jpg",
+      "assets/images/puppy-09.jpg",
+      "assets/images/puppy-01.jpg"
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-21T04:23:33.992Z"
+  },
+  {
+    "id": "maple",
+    "name": "Maple",
+    "breed": "Shaded Cream & Sable Piebald",
+    "age": "9 Weeks Old",
+    "sex": "Female",
+    "description": "Gentle piebald female with a creamy white chest, warm sable mask, and dark silk ears. Observant, calm, and quick to bond with her person.",
+    "price": 150,
+    "status": "published",
+    "photos": [
+      "assets/images/puppy-06.jpg",
+      "assets/images/puppy-04.jpg"
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-21T04:23:33.992Z"
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "breed": "Blue & Tan Long-Haired Dapple",
+    "age": "9 Weeks Old",
+    "sex": "Male",
+    "description": "Outgoing blue-and-tan dapple boy with symmetrical tan eyebrows and marbled silver coat. Always first to explore a squeaky toy or soft blanket.",
+    "price": 150,
+    "status": "published",
+    "photos": [
+      "assets/images/puppy-07.jpg",
+      "assets/images/puppy-08.jpg",
+      "assets/images/puppy-03.jpg"
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-21T04:23:33.992Z"
+  },
+  {
+    "id": "biscuit",
+    "name": "Biscuit",
+    "breed": "Light Fawn / Isabella & White",
+    "age": "9 Weeks Old",
+    "sex": "Male",
+    "description": "Rare soft fawn-and-white boy with a snowy forehead stripe and steel-blue eyes. Loves quiet naps, belly rubs, and following footsteps around the room.",
+    "price": 150,
+    "status": "published",
+    "photos": [
+      "assets/images/puppy-05.jpg",
+      "assets/images/puppy-04.jpg"
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-21T04:23:33.992Z"
+  },
+  {
+    "id": "milo",
+    "name": "Milo",
+    "breed": "Black & Tan Piebald",
+    "age": "9 Weeks Old",
+    "sex": "Male",
+    "description": "Handsome black-and-tan piebald boy with crisp tan eyebrows and glossy wavy ears. Cheerful, attentive, and eager to learn routines quickly.",
+    "price": 150,
+    "status": "published",
+    "photos": [
+      "assets/images/puppy-10.jpg",
+      "assets/images/puppy-03.jpg",
+      "assets/images/puppy-04.jpg"
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-21T04:23:33.992Z"
+  }
+]
