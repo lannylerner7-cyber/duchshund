@@ -1,0 +1,60 @@
+[
+  {
+    "trackingId": "LTH-2026-1042",
+    "createdAt": "2026-12-20T16:40:00.000Z",
+    "updatedAt": "2026-12-20T16:40:00.000Z",
+    "applicationStatus": "pending",
+    "paymentStatus": "pending",
+    "puppies": [
+      {
+        "id": "willow",
+        "name": "Willow",
+        "gender": "Female",
+        "coat": "Silver & Tan Dapple",
+        "fee": 150,
+        "photo": "assets/images/puppy-02.jpg"
+      }
+    ],
+    "totalFee": 150,
+    "location": {
+      "zip": "70501",
+      "city": "Lafayette",
+      "state": "LA"
+    },
+    "applicant": {
+      "fullName": "Hannah Morales",
+      "email": "hannah.morales@example.com",
+      "phone": "(337) 555-0194",
+      "streetAddress": "418 Camellia Blvd",
+      "city": "Lafayette",
+      "state": "LA",
+      "zip": "70501",
+      "yearsAtAddress": "4",
+      "housingType": "Own Home",
+      "landlordApproval": "N/A (Homeowner)",
+      "householdDetails": "2 adults, fenced backyard, work-from-home schedule",
+      "currentPets": "None currently; previously owned a senior Miniature Dachshund for 14 years",
+      "careFrequency": "Full-time home presence \u2014 3 scheduled feedings daily, potty breaks every 2 hours, ramp access to furniture",
+      "vetReadiness": "Established client at Acadiana Animal Clinic; ready for 12-week DHPP booster",
+      "carePledgeAccepted": true
+    },
+    "payment": {
+      "method": "zelle",
+      "methodLabel": "Zelle",
+      "referenceNote": "ZEL-99481204",
+      "receiptName": "zelle-receipt-LTH-2026-1042.svg",
+      "receiptType": "image/svg+xml",
+      "receiptDataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MjAiIGhlaWdodD0iMzIwIiB2aWV3Qm94PSIwIDAgNTIwIDMyMCI+CiAgPHJlY3Qgd2lkdGg9IjUyMCIgaGVpZ2h0PSIzMjAiIHJ4PSIxNiIgZmlsbD0iI0Y4RkFGQyIvPgogIDxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjQ4MCIgaGVpZ2h0PSIyODAiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjRTJFOEYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjQ4MCIgaGVpZ2h0PSI2NCIgcng9IjEyIiBmaWxsPSIjNkQxRUQ0Ii8+CiAgPHRleHQgeD0iNDIiIHk9IjU5IiBmaWxsPSIjRkZGRkZGIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIj5aZWxsZSBUcmFuc2ZlciBDb25maXJtYXRpb248L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjExOCIgZmlsbD0iIzY0NzQ4QiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCI+QU1PVU5UIFNFTlQ8L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjE1MiIgZmlsbD0iIzBGMTcyQSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjgwMCI+JDE1MC4wMDwvdGV4dD4KICA8dGV4dCB4PSI0MiIgeT0iMTkyIiBmaWxsPSIjNDc1NTY5IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj5TZW5kZXI6IEhhbm5haCBNb3JhbGVzPC90ZXh0PgogIDx0ZXh0IHg9IjQyIiB5PSIyMTYiIGZpbGw9IiM0NzU1NjkiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPk1lbW86IExvbmdUYWlsIEhlYXJ0aCAtIFdpbGxvdyAoTFRILTIwMjYtMTA0Mik8L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjI0MCIgZmlsbD0iIzQ3NTU2OSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+Q29uZmlybWF0aW9uIElEOiBaRUwtOTk0ODEyMDQ8L3RleHQ+CiAgPHJlY3QgeD0iMzQ4IiB5PSIxMTYiIHdpZHRoPSIxMjYiIGhlaWdodD0iMzAiIHJ4PSIxNSIgZmlsbD0iI0RDRkNFNyIvPgogIDx0ZXh0IHg9IjM3MCIgeT0iMTM2IiBmaWxsPSIjMTY2NTM0IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIj5TRU5UIC8gQ09NUExFVEVEPC90ZXh0PgogIDx0ZXh0IHg9IjQyIiB5PSIyNzgiIGZpbGw9IiM5NEEzQjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPlNhbXBsZSBwYXltZW50IHJlY2VpcHQgYXR0YWNoZWQgZm9yIGFkbWluIHZlcmlmaWNhdGlvbiBwcmV2aWV3PC90ZXh0Pgo8L3N2Zz4=",
+      "submittedAt": "2026-12-20T16:40:00.000Z"
+    },
+    "adminDecision": {
+      "applicationNote": "",
+      "pickupName": "",
+      "pickupAddress": "",
+      "pickupPhone": "",
+      "pickupNotes": "",
+      "paymentDeclineReason": "",
+      "decidedAt": ""
+    }
+  }
+]
