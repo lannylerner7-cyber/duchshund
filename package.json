@@ -1,0 +1,20 @@
+{
+  "name": "personal-paws-rehoming-dachshund-adoption",
+  "version": "1.0.0",
+  "description": "Personal Paws Rehoming full-stack Dachshund puppy adoption landing page, swipe matcher, 5-method checkout, receipt upload, order tracker, and admin approval dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "admin:hash": "node scripts/gen-admin.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
